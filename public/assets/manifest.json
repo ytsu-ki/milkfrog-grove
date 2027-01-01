@@ -1,0 +1,410 @@
+{
+  "graphics": {
+    "grass": [
+      "/assets/graphics/grass/grass_1.png",
+      "/assets/graphics/grass/grass_2.png",
+      "/assets/graphics/grass/grass_3.png"
+    ],
+    "monsters/bamboo/attack": [
+      "/assets/graphics/monsters/bamboo/attack/0.png"
+    ],
+    "monsters/bamboo/idle": [
+      "/assets/graphics/monsters/bamboo/idle/0.png",
+      "/assets/graphics/monsters/bamboo/idle/1.png",
+      "/assets/graphics/monsters/bamboo/idle/2.png",
+      "/assets/graphics/monsters/bamboo/idle/3.png"
+    ],
+    "monsters/bamboo/move": [
+      "/assets/graphics/monsters/bamboo/move/0.png",
+      "/assets/graphics/monsters/bamboo/move/1.png",
+      "/assets/graphics/monsters/bamboo/move/2.png",
+      "/assets/graphics/monsters/bamboo/move/3.png"
+    ],
+    "monsters/raccoon/attack": [
+      "/assets/graphics/monsters/raccoon/attack/0.png",
+      "/assets/graphics/monsters/raccoon/attack/1.png",
+      "/assets/graphics/monsters/raccoon/attack/2.png",
+      "/assets/graphics/monsters/raccoon/attack/3.png"
+    ],
+    "monsters/raccoon/idle": [
+      "/assets/graphics/monsters/raccoon/idle/0.png",
+      "/assets/graphics/monsters/raccoon/idle/1.png",
+      "/assets/graphics/monsters/raccoon/idle/2.png",
+      "/assets/graphics/monsters/raccoon/idle/3.png",
+      "/assets/graphics/monsters/raccoon/idle/4.png",
+      "/assets/graphics/monsters/raccoon/idle/5.png"
+    ],
+    "monsters/raccoon/move": [
+      "/assets/graphics/monsters/raccoon/move/0.png",
+      "/assets/graphics/monsters/raccoon/move/1.png",
+      "/assets/graphics/monsters/raccoon/move/2.png",
+      "/assets/graphics/monsters/raccoon/move/3.png",
+      "/assets/graphics/monsters/raccoon/move/4.png"
+    ],
+    "monsters/spirit/attack": [
+      "/assets/graphics/monsters/spirit/attack/0.png"
+    ],
+    "monsters/spirit/idle": [
+      "/assets/graphics/monsters/spirit/idle/0.png",
+      "/assets/graphics/monsters/spirit/idle/1.png",
+      "/assets/graphics/monsters/spirit/idle/2.png",
+      "/assets/graphics/monsters/spirit/idle/3.png"
+    ],
+    "monsters/spirit/move": [
+      "/assets/graphics/monsters/spirit/move/0.png",
+      "/assets/graphics/monsters/spirit/move/1.png",
+      "/assets/graphics/monsters/spirit/move/2.png",
+      "/assets/graphics/monsters/spirit/move/3.png"
+    ],
+    "monsters/squid/attack": [
+      "/assets/graphics/monsters/squid/attack/0 - Copy (2).png",
+      "/assets/graphics/monsters/squid/attack/0 - Copy (3).png",
+      "/assets/graphics/monsters/squid/attack/0 - Copy.png",
+      "/assets/graphics/monsters/squid/attack/0.png"
+    ],
+    "monsters/squid/idle": [
+      "/assets/graphics/monsters/squid/idle/0.png",
+      "/assets/graphics/monsters/squid/idle/1.png",
+      "/assets/graphics/monsters/squid/idle/2.png",
+      "/assets/graphics/monsters/squid/idle/3.png",
+      "/assets/graphics/monsters/squid/idle/4.png"
+    ],
+    "monsters/squid/move": [
+      "/assets/graphics/monsters/squid/move/0.png",
+      "/assets/graphics/monsters/squid/move/1.png",
+      "/assets/graphics/monsters/squid/move/2.png",
+      "/assets/graphics/monsters/squid/move/3.png"
+    ],
+    "objects": [
+      "/assets/graphics/objects/0.png",
+      "/assets/graphics/objects/01.png",
+      "/assets/graphics/objects/02.png",
+      "/assets/graphics/objects/03.png",
+      "/assets/graphics/objects/04.png",
+      "/assets/graphics/objects/05.png",
+      "/assets/graphics/objects/06.png",
+      "/assets/graphics/objects/07.png",
+      "/assets/graphics/objects/08.png",
+      "/assets/graphics/objects/09.png",
+      "/assets/graphics/objects/10.png",
+      "/assets/graphics/objects/11.png",
+      "/assets/graphics/objects/12.png",
+      "/assets/graphics/objects/13.png",
+      "/assets/graphics/objects/14.png",
+      "/assets/graphics/objects/15.png",
+      "/assets/graphics/objects/16.png",
+      "/assets/graphics/objects/17.png",
+      "/assets/graphics/objects/18.png",
+      "/assets/graphics/objects/19.png",
+      "/assets/graphics/objects/20.png"
+    ],
+    "particles/aura": [
+      "/assets/graphics/particles/aura/0.png",
+      "/assets/graphics/particles/aura/1.png",
+      "/assets/graphics/particles/aura/2.png",
+      "/assets/graphics/particles/aura/3.png"
+    ],
+    "particles/bamboo": [
+      "/assets/graphics/particles/bamboo/0.png",
+      "/assets/graphics/particles/bamboo/1.png"
+    ],
+    "particles/claw": [
+      "/assets/graphics/particles/claw/0.png",
+      "/assets/graphics/particles/claw/1.png",
+      "/assets/graphics/particles/claw/2.png",
+      "/assets/graphics/particles/claw/3.png"
+    ],
+    "particles/flame": [
+      "/assets/graphics/particles/flame/fire.png"
+    ],
+    "particles/flame/frames": [
+      "/assets/graphics/particles/flame/frames/0.png",
+      "/assets/graphics/particles/flame/frames/01.png",
+      "/assets/graphics/particles/flame/frames/02.png",
+      "/assets/graphics/particles/flame/frames/03.png",
+      "/assets/graphics/particles/flame/frames/04.png",
+      "/assets/graphics/particles/flame/frames/05.png",
+      "/assets/graphics/particles/flame/frames/06.png",
+      "/assets/graphics/particles/flame/frames/07.png",
+      "/assets/graphics/particles/flame/frames/08.png",
+      "/assets/graphics/particles/flame/frames/09.png",
+      "/assets/graphics/particles/flame/frames/10.png",
+      "/assets/graphics/particles/flame/frames/11.png"
+    ],
+    "particles/heal": [
+      "/assets/graphics/particles/heal/heal.png"
+    ],
+    "particles/heal/frames": [
+      "/assets/graphics/particles/heal/frames/0.png",
+      "/assets/graphics/particles/heal/frames/1.png",
+      "/assets/graphics/particles/heal/frames/2.png",
+      "/assets/graphics/particles/heal/frames/3.png",
+      "/assets/graphics/particles/heal/frames/4.png"
+    ],
+    "particles/leaf1": [
+      "/assets/graphics/particles/leaf1/leaf1_00000.png",
+      "/assets/graphics/particles/leaf1/leaf1_00001.png",
+      "/assets/graphics/particles/leaf1/leaf1_00002.png",
+      "/assets/graphics/particles/leaf1/leaf1_00003.png",
+      "/assets/graphics/particles/leaf1/leaf1_00004.png",
+      "/assets/graphics/particles/leaf1/leaf1_00005.png",
+      "/assets/graphics/particles/leaf1/leaf1_00006.png",
+      "/assets/graphics/particles/leaf1/leaf1_00007.png",
+      "/assets/graphics/particles/leaf1/leaf1_00008.png",
+      "/assets/graphics/particles/leaf1/leaf1_00009.png",
+      "/assets/graphics/particles/leaf1/leaf1_00010.png",
+      "/assets/graphics/particles/leaf1/leaf1_00011.png"
+    ],
+    "particles/leaf2": [
+      "/assets/graphics/particles/leaf2/leaf1_00000.png",
+      "/assets/graphics/particles/leaf2/leaf1_00001.png",
+      "/assets/graphics/particles/leaf2/leaf1_00002.png",
+      "/assets/graphics/particles/leaf2/leaf1_00003.png",
+      "/assets/graphics/particles/leaf2/leaf1_00004.png",
+      "/assets/graphics/particles/leaf2/leaf1_00005.png",
+      "/assets/graphics/particles/leaf2/leaf1_00006.png",
+      "/assets/graphics/particles/leaf2/leaf1_00007.png",
+      "/assets/graphics/particles/leaf2/leaf1_00008.png",
+      "/assets/graphics/particles/leaf2/leaf1_00009.png",
+      "/assets/graphics/particles/leaf2/leaf1_00010.png",
+      "/assets/graphics/particles/leaf2/leaf1_00011.png",
+      "/assets/graphics/particles/leaf2/leaf1_00012.png"
+    ],
+    "particles/leaf3": [
+      "/assets/graphics/particles/leaf3/leaf1_00000.png",
+      "/assets/graphics/particles/leaf3/leaf1_00001.png",
+      "/assets/graphics/particles/leaf3/leaf1_00002.png",
+      "/assets/graphics/particles/leaf3/leaf1_00003.png",
+      "/assets/graphics/particles/leaf3/leaf1_00004.png",
+      "/assets/graphics/particles/leaf3/leaf1_00005.png",
+      "/assets/graphics/particles/leaf3/leaf1_00006.png",
+      "/assets/graphics/particles/leaf3/leaf1_00007.png",
+      "/assets/graphics/particles/leaf3/leaf1_00008.png",
+      "/assets/graphics/particles/leaf3/leaf1_00009.png"
+    ],
+    "particles/leaf4": [
+      "/assets/graphics/particles/leaf4/leaf1_00000.png",
+      "/assets/graphics/particles/leaf4/leaf1_00001.png",
+      "/assets/graphics/particles/leaf4/leaf1_00002.png",
+      "/assets/graphics/particles/leaf4/leaf1_00003.png",
+      "/assets/graphics/particles/leaf4/leaf1_00004.png",
+      "/assets/graphics/particles/leaf4/leaf1_00005.png",
+      "/assets/graphics/particles/leaf4/leaf1_00006.png",
+      "/assets/graphics/particles/leaf4/leaf1_00007.png",
+      "/assets/graphics/particles/leaf4/leaf1_00008.png",
+      "/assets/graphics/particles/leaf4/leaf1_00009.png",
+      "/assets/graphics/particles/leaf4/leaf1_00010.png"
+    ],
+    "particles/leaf5": [
+      "/assets/graphics/particles/leaf5/leaf1_00000.png",
+      "/assets/graphics/particles/leaf5/leaf1_00001.png",
+      "/assets/graphics/particles/leaf5/leaf1_00002.png",
+      "/assets/graphics/particles/leaf5/leaf1_00003.png",
+      "/assets/graphics/particles/leaf5/leaf1_00004.png",
+      "/assets/graphics/particles/leaf5/leaf1_00005.png",
+      "/assets/graphics/particles/leaf5/leaf1_00006.png",
+      "/assets/graphics/particles/leaf5/leaf1_00007.png",
+      "/assets/graphics/particles/leaf5/leaf1_00008.png",
+      "/assets/graphics/particles/leaf5/leaf1_00009.png"
+    ],
+    "particles/leaf6": [
+      "/assets/graphics/particles/leaf6/leaf1_00000.png",
+      "/assets/graphics/particles/leaf6/leaf1_00001.png",
+      "/assets/graphics/particles/leaf6/leaf1_00002.png",
+      "/assets/graphics/particles/leaf6/leaf1_00003.png",
+      "/assets/graphics/particles/leaf6/leaf1_00004.png",
+      "/assets/graphics/particles/leaf6/leaf1_00005.png",
+      "/assets/graphics/particles/leaf6/leaf1_00006.png",
+      "/assets/graphics/particles/leaf6/leaf1_00007.png",
+      "/assets/graphics/particles/leaf6/leaf1_00008.png",
+      "/assets/graphics/particles/leaf6/leaf1_00009.png",
+      "/assets/graphics/particles/leaf6/leaf1_00010.png",
+      "/assets/graphics/particles/leaf6/leaf1_00011.png"
+    ],
+    "particles/leaf_attack": [
+      "/assets/graphics/particles/leaf_attack/0.png",
+      "/assets/graphics/particles/leaf_attack/1.png",
+      "/assets/graphics/particles/leaf_attack/2.png",
+      "/assets/graphics/particles/leaf_attack/3.png",
+      "/assets/graphics/particles/leaf_attack/4.png",
+      "/assets/graphics/particles/leaf_attack/5.png",
+      "/assets/graphics/particles/leaf_attack/6.png"
+    ],
+    "particles/nova": [
+      "/assets/graphics/particles/nova/0.png",
+      "/assets/graphics/particles/nova/1.png",
+      "/assets/graphics/particles/nova/2.png",
+      "/assets/graphics/particles/nova/3.png",
+      "/assets/graphics/particles/nova/4.png",
+      "/assets/graphics/particles/nova/5.png"
+    ],
+    "particles/raccoon": [
+      "/assets/graphics/particles/raccoon/0.png",
+      "/assets/graphics/particles/raccoon/1.png",
+      "/assets/graphics/particles/raccoon/2.png",
+      "/assets/graphics/particles/raccoon/3.png",
+      "/assets/graphics/particles/raccoon/4.png",
+      "/assets/graphics/particles/raccoon/5.png"
+    ],
+    "particles/slash": [
+      "/assets/graphics/particles/slash/0.png",
+      "/assets/graphics/particles/slash/1.png",
+      "/assets/graphics/particles/slash/2.png",
+      "/assets/graphics/particles/slash/3.png"
+    ],
+    "particles/smoke": [
+      "/assets/graphics/particles/smoke/0.png",
+      "/assets/graphics/particles/smoke/1.png",
+      "/assets/graphics/particles/smoke/2.png",
+      "/assets/graphics/particles/smoke/3.png",
+      "/assets/graphics/particles/smoke/4.png",
+      "/assets/graphics/particles/smoke/5.png"
+    ],
+    "particles/smoke2": [
+      "/assets/graphics/particles/smoke2/0.png",
+      "/assets/graphics/particles/smoke2/1.png",
+      "/assets/graphics/particles/smoke2/2.png",
+      "/assets/graphics/particles/smoke2/3.png",
+      "/assets/graphics/particles/smoke2/4.png",
+      "/assets/graphics/particles/smoke2/5.png"
+    ],
+    "particles/smoke_orange": [
+      "/assets/graphics/particles/smoke_orange/0.png",
+      "/assets/graphics/particles/smoke_orange/1.png",
+      "/assets/graphics/particles/smoke_orange/2.png",
+      "/assets/graphics/particles/smoke_orange/3.png",
+      "/assets/graphics/particles/smoke_orange/4.png",
+      "/assets/graphics/particles/smoke_orange/5.png"
+    ],
+    "particles/sparkle": [
+      "/assets/graphics/particles/sparkle/0.png",
+      "/assets/graphics/particles/sparkle/1.png",
+      "/assets/graphics/particles/sparkle/2.png",
+      "/assets/graphics/particles/sparkle/3.png",
+      "/assets/graphics/particles/sparkle/4.png"
+    ],
+    "particles/thunder": [
+      "/assets/graphics/particles/thunder/0.png",
+      "/assets/graphics/particles/thunder/1.png",
+      "/assets/graphics/particles/thunder/2.png",
+      "/assets/graphics/particles/thunder/3.png",
+      "/assets/graphics/particles/thunder/4.png",
+      "/assets/graphics/particles/thunder/5.png",
+      "/assets/graphics/particles/thunder/6.png",
+      "/assets/graphics/particles/thunder/7.png"
+    ],
+    "player/down": [
+      "/assets/graphics/player/down/down_0.png",
+      "/assets/graphics/player/down/down_1.png",
+      "/assets/graphics/player/down/down_2.png",
+      "/assets/graphics/player/down/down_3.png"
+    ],
+    "player/down_attack": [
+      "/assets/graphics/player/down_attack/attack_down.png"
+    ],
+    "player/down_idle": [
+      "/assets/graphics/player/down_idle/idle_down.png"
+    ],
+    "player/left": [
+      "/assets/graphics/player/left/left_0.png",
+      "/assets/graphics/player/left/left_1.png",
+      "/assets/graphics/player/left/left_2.png",
+      "/assets/graphics/player/left/left_3.png"
+    ],
+    "player/left_attack": [
+      "/assets/graphics/player/left_attack/attack_left.png"
+    ],
+    "player/left_idle": [
+      "/assets/graphics/player/left_idle/idle_left.png"
+    ],
+    "player/right": [
+      "/assets/graphics/player/right/right_0.png",
+      "/assets/graphics/player/right/right_1.png",
+      "/assets/graphics/player/right/right_2.png",
+      "/assets/graphics/player/right/right_3.png"
+    ],
+    "player/right_attack": [
+      "/assets/graphics/player/right_attack/attack_right.png"
+    ],
+    "player/right_idle": [
+      "/assets/graphics/player/right_idle/idle_right.png"
+    ],
+    "player/up": [
+      "/assets/graphics/player/up/up_0.png",
+      "/assets/graphics/player/up/up_1.png",
+      "/assets/graphics/player/up/up_2.png",
+      "/assets/graphics/player/up/up_3.png"
+    ],
+    "player/up_attack": [
+      "/assets/graphics/player/up_attack/attack_up.png"
+    ],
+    "player/up_idle": [
+      "/assets/graphics/player/up_idle/idle_up.png"
+    ],
+    "test": [
+      "/assets/graphics/test/player.png",
+      "/assets/graphics/test/rock.png"
+    ],
+    "tilemap": [
+      "/assets/graphics/tilemap/details.png",
+      "/assets/graphics/tilemap/Floor.png",
+      "/assets/graphics/tilemap/ground.png"
+    ],
+    "weapons/axe": [
+      "/assets/graphics/weapons/axe/down.png",
+      "/assets/graphics/weapons/axe/full.png",
+      "/assets/graphics/weapons/axe/left.png",
+      "/assets/graphics/weapons/axe/right.png",
+      "/assets/graphics/weapons/axe/up.png"
+    ],
+    "weapons/lance": [
+      "/assets/graphics/weapons/lance/down.png",
+      "/assets/graphics/weapons/lance/full.png",
+      "/assets/graphics/weapons/lance/left.png",
+      "/assets/graphics/weapons/lance/right.png",
+      "/assets/graphics/weapons/lance/up.png"
+    ],
+    "weapons/rapier": [
+      "/assets/graphics/weapons/rapier/down.png",
+      "/assets/graphics/weapons/rapier/full.png",
+      "/assets/graphics/weapons/rapier/left.png",
+      "/assets/graphics/weapons/rapier/right.png",
+      "/assets/graphics/weapons/rapier/up.png"
+    ],
+    "weapons/sai": [
+      "/assets/graphics/weapons/sai/down.png",
+      "/assets/graphics/weapons/sai/full.png",
+      "/assets/graphics/weapons/sai/left.png",
+      "/assets/graphics/weapons/sai/right.png",
+      "/assets/graphics/weapons/sai/up.png"
+    ],
+    "weapons/sword": [
+      "/assets/graphics/weapons/sword/down.png",
+      "/assets/graphics/weapons/sword/full.png",
+      "/assets/graphics/weapons/sword/left.png",
+      "/assets/graphics/weapons/sword/right.png",
+      "/assets/graphics/weapons/sword/up.png"
+    ]
+  },
+  "audio": {
+    "death.wav": "/assets/audio/death.wav",
+    "Fire.wav": "/assets/audio/Fire.wav",
+    "heal.wav": "/assets/audio/heal.wav",
+    "hit.wav": "/assets/audio/hit.wav",
+    "main.mp3": "/assets/audio/main.mp3",
+    "main.ogg": "/assets/audio/main.ogg",
+    "sword.wav": "/assets/audio/sword.wav",
+    "attack/claw.wav": "/assets/audio/attack/claw.wav",
+    "attack/fireball.wav": "/assets/audio/attack/fireball.wav",
+    "attack/slash.wav": "/assets/audio/attack/slash.wav"
+  },
+  "map": {
+    "map_Details.csv": "/assets/map/map_Details.csv",
+    "map_Entities.csv": "/assets/map/map_Entities.csv",
+    "map_Floor.csv": "/assets/map/map_Floor.csv",
+    "map_FloorBlocks.csv": "/assets/map/map_FloorBlocks.csv",
+    "map_Grass.csv": "/assets/map/map_Grass.csv",
+    "map_Objects.csv": "/assets/map/map_Objects.csv"
+  },
+  "font": "/assets/graphics/font/PressStart2P-Regular.ttf"
+}
